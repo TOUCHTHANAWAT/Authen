@@ -1,0 +1,35 @@
+{
+  "Common": {
+    "switchTheme": "สลับธีม",
+    "switchLanguage": "เปลี่ยนภาษา",
+    "light": "สว่าง",
+    "dark": "มืด",
+    "secureAuthentication": "ระบบยืนยันตัวตนที่ปลอดภัย"
+  },
+  "Login": {
+    "metaTitle": "เข้าสู่ระบบ",
+    "title": "Welcome back",
+    "description": "เข้าสู่ระบบเพื่อใช้งานบัญชีของคุณ",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "passwordPlaceholder": "กรอกรหัสผ่านของคุณ",
+    "submit": "เข้าสู่ระบบ",
+    "submitting": "กำลังเข้าสู่ระบบ..."
+  },
+  "Dashboard": {
+    "overview": "ภาพรวม",
+    "greeting": "สวัสดี {name}",
+    "welcomeBack": "ยินดีต้อนรับกลับมา",
+    "name": "ชื่อ",
+    "email": "อีเมล",
+    "status": "สถานะ",
+    "loggedIn": "เข้าสู่ระบบแล้ว",
+    "logout": "ออกจากระบบ",
+    "loggingOut": "กำลังออก..."
+  },
+  "Errors": {
+    "INVALID_CREDENTIALS": "อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+    "EMAIL_TAKEN": "อีเมลนี้ถูกใช้งานแล้ว",
+    "UNKNOWN": "เกิดข้อผิดพลาด กรุณาลองใหม่"
+  }
+}

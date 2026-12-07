@@ -1,0 +1,35 @@
+{
+  "Common": {
+    "switchTheme": "Toggle theme",
+    "switchLanguage": "Change language",
+    "light": "Light",
+    "dark": "Dark",
+    "secureAuthentication": "Secure Authentication"
+  },
+  "Login": {
+    "metaTitle": "Sign in",
+    "title": "Welcome back",
+    "description": "Sign in to access your account",
+    "email": "Email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "submit": "Sign in",
+    "submitting": "Signing in..."
+  },
+  "Dashboard": {
+    "overview": "Overview",
+    "greeting": "Hello {name}",
+    "welcomeBack": "Welcome back",
+    "name": "Name",
+    "email": "Email",
+    "status": "Status",
+    "loggedIn": "Signed in",
+    "logout": "Sign out",
+    "loggingOut": "Signing out..."
+  },
+  "Errors": {
+    "INVALID_CREDENTIALS": "Incorrect email or password",
+    "EMAIL_TAKEN": "This email is already in use",
+    "UNKNOWN": "Something went wrong. Please try again"
+  }
+}

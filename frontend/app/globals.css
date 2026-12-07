@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-surface: #ffffff;
+  --color-surface-muted: #fafafa;
+  --color-foreground: #171717;
+  --color-muted-foreground: #737373;
+  --color-border: #e5e5e5;
+  --color-primary: #171717;
+  --color-primary-hover: #404040;
+  --color-primary-foreground: #ffffff;
+  --color-danger-bg: #fef2f2;
+  --color-danger-border: #fecaca;
+  --color-danger-text: #dc2626;
+}
+
+.dark {
+  --color-surface: #171717;
+  --color-surface-muted: #0a0a0a;
+  --color-foreground: #fafafa;
+  --color-muted-foreground: #a3a3a3;
+  --color-border: #262626;
+  --color-primary: #fafafa;
+  --color-primary-hover: #d4d4d4;
+  --color-primary-foreground: #171717;
+  --color-danger-bg: #3f1515;
+  --color-danger-border: #7f1d1d;
+  --color-danger-text: #fca5a5;
+}
+
+.mesh-gradient {
+  background-image:
+    radial-gradient(
+      at 10% 10%,
+      rgba(244, 114, 182, 0.18) 0px,
+      transparent 50%
+    ),
+    radial-gradient(
+      at 90% 20%,
+      rgba(96, 165, 250, 0.18) 0px,
+      transparent 50%
+    ),
+    radial-gradient(
+      at 50% 100%,
+      rgba(216, 180, 254, 0.12) 0px,
+      transparent 50%
+    );
+}
+
+.dark .mesh-gradient {
+  background-image:
+    radial-gradient(
+      at 10% 10%,
+      rgba(244, 114, 182, 0.10) 0px,
+      transparent 50%
+    ),
+    radial-gradient(
+      at 90% 20%,
+      rgba(96, 165, 250, 0.10) 0px,
+      transparent 50%
+    ),
+    radial-gradient(
+      at 50% 100%,
+      rgba(216, 180, 254, 0.08) 0px,
+      transparent 50%
+    );
+}
+
+body {
+  background-color: var(--color-surface-muted);
+  color: var(--color-foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ใส่ class "theme-transition" ที่ <html> ชั่วคราวตอนสลับธีม (ดู theme-toggle.tsx) */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition:
+      background-color 300ms ease,
+      color 300ms ease,
+      border-color 300ms ease,
+      fill 300ms ease,
+      stroke 300ms ease,
+      box-shadow 300ms ease !important;
+  }
+}
